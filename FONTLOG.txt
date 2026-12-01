@@ -1,0 +1,2 @@
+*In 3 September 2023 made version 0.4.4 by Florin Ciprian Bodin; 
+*Updated from aramaic to Paleo Hebrew based on the version by Kris J. Udd. 2007.
